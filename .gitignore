@@ -1,0 +1,14 @@
+.venv/
+.cache/
+__pycache__/
+*.pyc
+*.pyo
+
+# Never commit device backups, partition images, or account/unlock credentials
+*.img
+*.bin
+*.hex
+*.der
+*auth*.json
+*session*.json
+*token*.json

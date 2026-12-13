@@ -1,0 +1,4 @@
+cryptography>=41
+requests>=2.31
+flask>=3.0
+deeptesting-client @ git+https://github.com/mikoker/deeptest.git@8198a408ad09a9229f1add4a1b5ecf3816d8bb67
